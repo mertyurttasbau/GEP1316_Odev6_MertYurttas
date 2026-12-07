@@ -21,7 +21,7 @@
 
 /* Aydınlık Mod Değişkenleri */
 body.light-mode {
-    --bg-main: #f1f5f9;
+    --bg-main: #eef2f6;
     --bg-navy: #ffffff;
     --bg-navy-card: #f8fafc;
     --bg-navbar: #ffffff;
@@ -132,6 +132,20 @@ a:focus, input:focus, textarea:focus, button:focus, video:focus {
     color: #ffffff;
 }
 
+/* Aydınlık Modda Buton Kontrastı */
+body.light-mode .pill-btn {
+    background-color: #f8fafc;
+    color: #b45309;
+    border-color: #cbd5e1;
+}
+
+body.light-mode .pill-btn:hover,
+body.light-mode .pill-btn.active {
+    background-color: var(--accent-purple);
+    color: #ffffff;
+    border-color: var(--accent-purple);
+}
+
 /* HERO / TANITIM KARTI */
 .hero-wrapper,
 .section-container {
@@ -170,6 +184,11 @@ a:focus, input:focus, textarea:focus, button:focus, video:focus {
     margin-bottom: 1.5rem;
 }
 
+body.light-mode .status-pill {
+    background-color: #f3e8ff;
+    color: #581c87;
+}
+
 .status-pill .dot {
     width: 8px;
     height: 8px;
@@ -194,6 +213,10 @@ a:focus, input:focus, textarea:focus, button:focus, video:focus {
 
 .hero-desc strong {
     color: var(--accent-yellow);
+}
+
+body.light-mode .hero-desc strong {
+    color: #b45309;
 }
 
 .hero-actions {
@@ -246,7 +269,7 @@ a:focus, input:focus, textarea:focus, button:focus, video:focus {
     border: 1px solid var(--border-line);
     border-radius: 14px;
     padding: 0.75rem;
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
 }
 
 .hero-photo-frame img {
@@ -280,6 +303,10 @@ a:focus, input:focus, textarea:focus, button:focus, video:focus {
 .panel-header h2 {
     font-size: 1.4rem;
     color: var(--accent-yellow);
+}
+
+body.light-mode .panel-header h2 {
+    color: #b45309;
 }
 
 .badge-purple {
@@ -464,7 +491,7 @@ textarea::placeholder {
 footer {
     text-align: center;
     padding: 1.5rem 1rem 2.5rem;
-    color: #94a3b8;
+    color: #64748b;
     font-size: 0.88rem;
 }
 
