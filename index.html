@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mert Yurttaş | Çizgi Film ve Animasyon • Dijital Kartvizit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ÜST NAVİGASYON ÇUBUĞU -->
+    <header class="top-navbar">
+        <div class="nav-container">
+            <a href="#ana-sayfa" class="brand-logo" aria-label="Mert Yurttaş Ana Sayfa">
+                <span class="brand-icon" aria-hidden="true"></span>
+                <span class="brand-text">
+                    <strong>MERT YURTTAŞ</strong>
+                    <small>ÇİZGİ FİLM VE ANİMASYON</small>
+                </span>
+            </a>
+
+            <nav aria-label="Ana Menü">
+                <ul class="nav-pills">
+                    <li><a href="#ana-sayfa" class="pill-btn active">Ana Sayfa</a></li>
+                    <li><a href="#hakkimda" class="pill-btn">Hakkımda</a></li>
+                    <li><a href="#projeler" class="pill-btn">Projeler (9)</a></li>
+                    <li><a href="#iletisim" class="pill-btn">İletişim</a></li>
+                    <li><button type="button" id="tema-butonu" class="pill-btn">Aydınlık Mod</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO / DİJİTAL KARTVİZİT BÖLÜMÜ -->
+        <section id="ana-sayfa" class="hero-wrapper">
+            <div class="hero-card">
+                <div class="hero-content">
+                    <div class="status-pill">
+                        <span class="dot" aria-hidden="true"></span>
+                        <span>ÇİZGİ FİLM VE ANİMASYON • 4. SINIF DİJİTAL KARTVİZİT</span>
+                    </div>
+
+                    <h1>Merhaba, Ben Mert Yurttaş. Karakterlere ve Dünyalara Hareket Kazandırıyorum.</h1>
+
+                    <p class="hero-desc">
+                        Çizgi Film ve Animasyon bölümü son sınıf öğrencisiyim; kariyerimde <strong>3D animasyon ve modelleme</strong> alanlarında ilerlemek istiyorum. Yazılım veya yapay zekâ alanında profesyonel bir hedefim olmasa da bölümüme katkı sağlayacak dijital araçları öğrenmeye önem veriyorum.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#projeler" class="primary-btn">Çalışmalarımı İncele</a>
+                        <a href="https://mertyurttasbau.github.io/mert-yurttas-portfolyo/" target="_blank" rel="noopener" class="secondary-btn">Önceki Portfolyo Sitem &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="hero-photo-frame">
+                    <img src="ben.jpg" alt="Mert Yurttaş'ın vesikalık portre fotoğrafı">
+                </div>
+            </div>
+        </section>
+
+        <!-- HAKKIMDA VE İLGİ ALANLARI -->
+        <section id="hakkimda" class="section-container">
+            <div class="framed-panel">
+                <div class="panel-header">
+                    <h2>Hakkımda &amp; İlgi Alanlarım</h2>
+                    <span class="badge-purple">3D Animasyon • Modelleme</span>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>Üretim sürecimin merkezinde 3D karakter ve çevre modelleme, rigging ve hareket tasarımı yer alıyor. Bölüm projelerimin yanı sıra dijital hikâye anlatımını besleyen farklı sanat disiplinleriyle yakından ilgileniyorum.</p>
+                    </div>
+                    <div class="about-interests">
+                        <h3>İlgi Alanlarım &amp; Odak Noktalarım</h3>
+                        <ul class="tag-list">
+                            <li>3D Animasyon &amp; Modelleme</li>
+                            <li>Blender &amp; ZBrush</li>
+                            <li>Video Oyunları</li>
+                            <li>Sinema</li>
+                            <li>Çizgi Romanlar</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJELER / ÇALIŞMALARIM -->
+        <section id="projeler" class="section-container">
+            <div class="framed-panel">
+                <div class="panel-header">
+                    <h2>Çalışmalarımı Filtrele</h2>
+                    <span class="badge-purple">Etkileşimli Kategori Seçimi</span>
+                </div>
+                <div id="filtre-alani" class="filter-bar">
+                    <button type="button" class="pill-btn active" data-filtre="tumu">Tümü (9)</button>
+                    <button type="button" class="pill-btn" data-filtre="3d">3D Modelleme &amp; Rigging</button>
+                    <button type="button" class="pill-btn" data-filtre="2d">2D Animasyon &amp; Animatic</button>
+                    <button type="button" class="pill-btn" data-filtre="konsept">Karakter &amp; Konsept</button>
+                </div>
+            </div>
+
+            <!-- KATEGORİ 1 -->
+            <div class="category-block" data-kategori="3d">
+                <div class="panel-header">
+                    <h2>3D Modelleme &amp; Rigging</h2>
+                    <span class="badge-purple">3 Çalışma</span>
+                </div>
+                <div class="work-grid">
+                    <article class="work-card">
+                        <div class="media-frame">
+                            <img src="modelleme_1.jpg" alt="Blender ortamında stilize köpek karakterinin ön, üst ve yan ortografik retopology görünümü">
+                        </div>
+                        <div class="card-info">
+                            <h3>Stilize Karakter Modelleme &amp; Retopology</h3>
+                            <p>Blender üzerinde ön, üst ve yan ortografik açılardan topoloji akışı düzenlenmiş 3D karakter modeli.</p>
+                        </div>
+                    </article>
+
+                    <article class="work-card">
+                        <div class="media-frame">
+                            <img src="modelleme_2.jpg" alt="Boynuzlu ve toynaklı mitolojik yaratık karakterinin ön, yan ve arka açıdan kas anatomisi sculpting çalışması">
+                        </div>
+                        <div class="card-info">
+                            <h3>Yaratık Anatomi &amp; Sculpting</h3>
+                            <p>Yüksek poligonlu kas yapısı, boynuz detayları ve anatomik oranlar üzerine dijital heykel çalışması.</p>
+                        </div>
+                    </article>
+
+                    <article class="work-card">
+                        <div class="media-frame">
+                            <img src="modelleme_rigging.jpg" alt="Çok bacaklı mekanik örümcek aracının Blender Armature kemik ve kontrol eğrileriyle rigging görünümü">
+                        </div>
+                        <div class="card-info">
+                            <h3>Mekanik Örümcek Rigging</h3>
+                            <p>Çok bacaklı mekanik araç modeli için özel kemik hiyerarşisi ve kontrol eğrileri (Armature rig) kurulumu.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <!-- KATEGORİ 2 -->
+            <div class="category-block" data-kategori="2d">
+                <div class="panel-header">
+                    <h2>2D Animasyon &amp; Animatic</h2>
+                    <span class="badge-purple">4 Çalışma</span>
+                </div>
+                <div class="work-grid">
+                    <article class="work-card">
+                        <div class="media-frame">
+                            <video controls preload="metadata" aria-label="Alev püskürten yaratık karakterinin 2D hareket ve efekt animasyon videosu">
+                                <source src="cel_motion_1.mp4" type="video/mp4">
+                                Tarayıcınız video etiketini desteklemiyor.
+                            </video>
+                        </div>
+                        <div class="card-info">
+                            <h3>Alev Püskürten Yaratık Animasyonu</h3>
+                            <p>Yaratık hareket dinamiği ve 2D efekt zamanlaması üzerine kısa animasyon denemesi.</p>
+                        </div>
+                    </article>
+
+                    <article class="work-card">
+                        <div class="media-frame">
+                            <video controls preload="metadata" aria-label="Arı ve karınca karakterlerinin ormanda geçen hikâyesini anlatan storyboard animatic videosu">
+                                <source src="honeyfier_animatic.mp4" type="video/mp4">
+                                Tarayıcınız video etiketini desteklemiyor.
+                            </video>
+                        </div>
+                        <div class="card-info">
+                            <h3>Honeyfier – Hikâye Animatic</h3>
+                            <p>Sahne zamanlaması, kamera açıları ve karakter oyunculuğunu kurgulayan animatic çalışması.</p>
+                        </div>
+                    </article>
+
+                    <article class="work-card">
+                        <div class="media-frame">
+                            <video controls preload="metadata" aria-label="Karakterin koşu döngüsü ve yumruk saldırısı hareketini gösteren 2D aksiyon animasyon videosu">
+                                <source src="cel_motion_2.mp4" type="video/mp4">
+                                Tarayıcınız video etiketini desteklemiyor.
+                            </video>
+                        </div>
+                        <div class="card-info">
+                            <h3>Koşu ve Yumruk Aksiyon Çalışması</h3>
+                            <p>Ağırlık aktarımı, hızlanma ve vuruş hissi odaklı 2D hareket çalışması.</p>
+                        </div>
+                    </article>
+
+                    <article class="work-card">
+                        <div class="media-frame">
+                            <video controls preload="metadata" aria-label="Karakterin kurt adama dönüşümünü gösteren 2D kare kare animasyon videosu">
+                                <source src="cel_motion_3.mp4" type="video/mp4">
+                                Tarayıcınız video etiketini desteklemiyor.
+                            </video>
+                        </div>
+                        <div class="card-info">
+                            <h3>Kurt Adam Dönüşüm Animasyonu</h3>
+                            <p>Karakter silüeti ve anatomik değişim üzerine kare kare (cel motion) dönüşüm sekansı.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <!-- KATEGORİ 3 -->
+            <div class="category-block" data-kategori="konsept">
+                <div class="panel-header">
+                    <h2>Karakter Tasarımı &amp; Konsept Çizim</h2>
+                    <span class="badge-purple">2 Çalışma</span>
+                </div>
+                <div class="work-grid">
+                    <article class="work-card">
+                        <div class="media-frame white-canvas">
+                            <img src="konsept_ornek_1.jpg" alt="Gözlüklü ve çizgili kostümlü steampunk kadın karakterin çizgi ve renkli turnaround konsept çizimi">
+                        </div>
+                        <div class="card-info">
+                            <h3>Steampunk Karakter Turnaround</h3>
+                            <p>3D modelleme aşamasına referans oluşturmak üzere hazırlanan çizgi ve renk paleti paftası.</p>
+                        </div>
+                    </article>
+
+                    <article class="work-card">
+                        <div class="media-frame">
+                            <img src="konsept_ornek_3.jpg" alt="Khadenum adlı zehir-ateş tipi yaratık ve eğitmeni Gym Leader karakterinin yüz ifadeleri ve poz eskizlerini içeren konsept sayfası">
+                        </div>
+                        <div class="card-info">
+                            <h3>Khadenum &amp; Gym Leader Konsept Paftası</h3>
+                            <p>Yaratık tasarımı, karakter kostümü, yüz ifadeleri ve dinamik poz eskizlerini içeren konsept çalışması.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- İLETİŞİM BÖLÜMÜ -->
+        <section id="iletisim" class="section-container">
+            <div class="framed-panel">
+                <div class="panel-header">
+                    <h2>İletişim</h2>
+                    <span class="badge-purple">Dijital Kartvizit Formu</span>
+                </div>
+                <form action="#" method="post" class="contact-form" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="ad">Adınız Soyadınız:</label>
+                            <input type="text" id="ad" name="ad" placeholder="Adınızı ve soyadınızı girin">
+                        </div>
+                        <div class="form-group">
+                            <label for="eposta">E-posta Adresiniz:</label>
+                            <input type="email" id="eposta" name="eposta" placeholder="ornek@bau.edu.tr">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="mesaj">Mesajınız:</label>
+                        <textarea id="mesaj" name="mesaj" rows="4" placeholder="Proje veya iş birliği mesajınızı buraya yazabilirsiniz..."></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label class="checkbox-label" for="kvkk-onay">
+                            <input type="checkbox" id="kvkk-onay" name="kvkk-onay">
+                            <span>Gönderdiğim ad, e-posta ve mesaj verilerinin yalnızca iletişim talebime yanıt vermek amacıyla işleneceğini ve tarayıcıda kalıcı olarak saklanmayacağını anladım (KVKK bilgilendirmesi).</span>
+                        </label>
+                    </div>
+                    <p id="form-durum" class="form-status" role="status" aria-live="polite"></p>
+                    <button type="submit" class="primary-btn">Mesaj Gönder</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Mert Yurttaş • Çizgi Film ve Animasyon • GEP1316 Kodlama Okuryazarlığı</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
