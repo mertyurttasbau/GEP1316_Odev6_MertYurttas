@@ -4,7 +4,7 @@ Bu depo, **GEP1316 Kodlama Okuryazarlığı** dersi kapsamında hazırlanan **Ö
 
 ## Bağlantılar
 
-- **Canlı Yayın (GitHub Pages):** https://mertyurttasbau.github.io/GEP1316_Odev6_MertYurttas/
+- **GitHub Page:** https://mertyurttasbau.github.io/GEP1316_Odev6_MertYurttas/
 - **GitHub Deposu:** https://github.com/mertyurttasbau/GEP1316_Odev6_MertYurttas.git
 
 ## Proje İçeriği ve Etkileşimler
